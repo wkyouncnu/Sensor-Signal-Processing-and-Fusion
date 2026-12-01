@@ -46,7 +46,7 @@ if ~isfolder(fullfile(here, 'img')), mkdir(fullfile(here, 'img')); end
 img = fullfile(here, 'img');
 
 push_vars(V);
-animate  = 0;        % 화면을 그리지 않는다 / no live window
+animate  = 1;        % 화면을 그리지 않는다 / no live window
 pace     = 0;        % 현실 시간으로 기다리지 않는다 / no real-time pacing
 W07batch = true;     % run_alone 이 animate 를 올리지 않게 / keep it quiet
 W07quiet = true;     % StopFcn 의 그림을 끈다. 이 파일이 대신 그린다
