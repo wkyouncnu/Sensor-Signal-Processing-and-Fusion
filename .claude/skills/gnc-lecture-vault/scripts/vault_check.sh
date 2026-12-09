@@ -357,9 +357,13 @@ check_svg() {
 
   head2 "13. 남은 잔여물"
   local n
-  n=$( { find . -name '*.bak'; find . -name '*.orig'; find . -name '.md2pdf_*.html'; \
+  # *.original — 모델을 고치기 전에 손으로 떠 둔 .slx 사본. 2026-12-09 에
+  # W07_alloc_chain.slx.original(162 KB)이 `git add -A` 로 올라갔다. 패턴이 없어서
+  # 여기서 못 잡았다 — .bak·.orig 과 같은 잔여물이다.
+  n=$( { find . -name '*.bak'; find . -name '*.orig'; find . -name '*.original'; \
+         find . -name '.md2pdf_*.html'; \
          find . -name '_check.html'; } 2>/dev/null | wc -l )
-  note "*.bak / *.orig / 임시 HTML" "$n"
+  note "*.bak / *.orig / *.original / 임시 HTML" "$n"
   FAIL=$((FAIL+n))
   return 0
 }

@@ -37,7 +37,7 @@ if ~isfolder(fullfile(here, 'img')), mkdir(fullfile(here, 'img')); end
 img = fullfile(here, 'img');
 
 push_vars(V);
-animate  = 0;
+animate  = 1;
 pace     = 0;
 W07batch = true;
 W07quiet = true;     % StopFcn 의 그림을 끈다. 이 파일이 대신 그린다

@@ -42,6 +42,20 @@ PLAN_*_draft.md
 # 읽을 때는 _tools/pdf2png.ps1 로 쪽마다 PNG 를 구워 스크래치패드에서 본다.
 lectures/노트_*.pdf
 
+# 시험지·모범답안·채점기준·채점방법. 사용자 지시(2026-12-09): **GitHub 에 올리지 않는다.**
+# 학생들이 이 저장소를 `git pull` 해서 수업 파일을 받는다 — 시험이 올라가면 그대로 읽힌다.
+# 파일은 지우지 않는다. 디스크에 두고 올리지만 않는다.
+# 2026-12-09 에 git_autopush.sh 의 `git add -A` 가 90_exam/2026_final 여섯 파일을
+# 커밋 5c8afc2 로 올려 버렸고, reset --soft 와 force-with-lease 로 원격에서 지웠다.
+90_exam/
+*_exam.tex
+*_exam.pdf
+*_solutions.tex
+*_solutions.pdf
+
+# 모델을 고치기 전에 손으로 떠 둔 사본. 저장된 .slx 이 원본이므로 중복이다 (2026-12-09).
+*.original
+
 # svgzoom.sh 가 쓰는 헤드리스 Chrome 프로필(14 MB, 파일 199개). 사용자 지시(2026-11-24).
 # 그림이 아니라 브라우저가 매번 다시 쓰는 캐시라 세션마다 변경으로 잡혔다.
 # 지우지 않는다 — 스크립트가 --user-data-dir 로 이 폴더를 다시 만든다.
